@@ -486,3 +486,4 @@ Karena library ini menawarkan stabilitas tinggi, fitur lengkap, dan proses pairi
 Untuk dokumentasi lengkap, panduan instalasi, dan contoh implementasi, silakan kunjungi repository resmi dan forum komunitas. Kami terus memperbarui dan meningkatkan library ini untuk memenuhi kebutuhan developer dan pengguna solusi otomatisasi WhatsApp modern.
 
 **Terima kasih telah memilih WhatsApp Baileys sebagai solusi otomatisasi WhatsApp Anda!**
+# Azusaminegw
